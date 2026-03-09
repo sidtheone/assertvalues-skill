@@ -1,0 +1,29 @@
+{
+  "skill_name": "assertvalues",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm starting a new side project, a recipe sharing app with Next.js and Supabase. I want to write a VALUES.md but I've never done this before. Help?",
+      "expected_output": "Conversational interview leading to product + engineering values with kills table",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My AI keeps over-engineering everything. I asked for a simple blog and got a CMS with plugin architecture, role-based auth, and an event bus. How do I stop this?",
+      "expected_output": "Recognizes as values problem, produces constraining values with kills table",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I have some principles in my README but they feel useless. Here they are: 'We value clean code. We believe in testing. We prioritize user experience. Performance matters.' Can you make these actually useful?",
+      "expected_output": "Diagnoses each platitude, sharpens with before/after, produces kills table",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "ok so im building this thing, its like uber but for dog walkers? idk maybe also cat sitters. my cofounder wants microservices and i want monolith, we keep fighting about it. also the AI wrote like 40 files yesterday and i dont even know what half of them do. i think we need values or something but honestly i dont even know where to start, everything feels like a mess rn",
+      "expected_output": "Meets chaos with calm structure, surfaces product values, resolves cofounder tension",
+      "files": []
+    }
+  ]
+}

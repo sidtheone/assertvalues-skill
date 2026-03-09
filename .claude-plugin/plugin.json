@@ -1,0 +1,13 @@
+{
+  "name": "assertvalues",
+  "description": "Write sharp, constraining project values that propagate into every decision. Product values first, then engineering, UX, DevOps — whatever layers your project needs.",
+  "author": {
+    "name": "Sid Arora",
+    "url": "https://github.com/sidtheone"
+  },
+  "homepage": "https://assertvalues.dev",
+  "repository": "https://github.com/sidtheone/assertvalues-skill",
+  "license": "MIT",
+  "version": "1.0.0",
+  "tags": ["values", "architecture", "product", "engineering", "workflow"]
+}
